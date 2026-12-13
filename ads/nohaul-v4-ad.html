@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;font-family:"Helvetica Neue",Arial,sans-serif;overflow:hidden}
+.ad{width:1080px;height:1350px;display:flex;flex-direction:column}
+.winter{position:relative;flex:0 0 610px;background:linear-gradient(180deg,#1b2633 0%,#2c3a4a 100%);color:#fff;padding:80px 84px 0;overflow:hidden}
+.snow{position:absolute;inset:0;pointer-events:none}
+.tag{display:inline-block;font-size:24px;letter-spacing:4px;font-weight:700;text-transform:uppercase;padding:10px 18px;border:2px solid currentColor;border-radius:4px;margin-bottom:44px;position:relative}
+.winter .tag{color:#cfe0f0}
+h1{font-size:80px;line-height:1.05;font-weight:800;letter-spacing:-1.5px;position:relative;max-width:880px}
+.winter p{font-size:38px;line-height:1.3;color:#cfdbe6;margin-top:34px;max-width:640px;position:relative}
+.spring{flex:1;background:linear-gradient(180deg,#f4f1df 0%,#dfeac6 100%);color:#1f2d16;padding:110px 84px 0;position:relative}
+.spring .tag{color:#4c7a2c}
+h2{font-size:64px;line-height:1.08;font-weight:800;letter-spacing:-1px;max-width:900px}
+.spring p{font-size:38px;line-height:1.3;color:#3b4a2f;margin-top:28px}
+.cta{flex:0 0 190px;background:#111;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 84px}
+.btn{background:#f2c230;color:#111;font-weight:800;font-size:36px;padding:28px 40px;border-radius:10px}
+.brand{text-align:right}
+.brand .name{font-size:48px;font-weight:900;letter-spacing:3px}
+.brand .url{font-size:26px;color:#bbb;letter-spacing:2px;margin-top:6px}
+</style></head><body>
+<div class="ad">
+  <section class="winter">
+    <svg class="snow" width="1080" height="610" id="snow"></svg>
+    <div class="tag">Elkhart, winter</div>
+    <h1>Snow was still falling in Elkhart.</h1>
+    <p>The dealers wanted spring scenes, and the unit had to stay home.</p>
+  </section>
+  <section class="spring">
+    <div class="tag">Spring, on location</div>
+    <h2>We shot it where spring had already started.</h2>
+    <p>Images and video arrived before spring did.</p>
+  </section>
+  <footer class="cta">
+    <div class="btn">Book a 30-minute call</div>
+    <div class="brand"><div class="name">NOHAUL</div><div class="url">NOHAUL.COM</div></div>
+  </footer>
+</div>
+<script>
+const s=document.getElementById('snow');let seed=7;const r=()=>(seed=(seed*9301+49297)%233280)/233280;
+for(let i=0;i<140;i++){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');
+c.setAttribute('cx',r()*1080);c.setAttribute('cy',r()*610);c.setAttribute('r',1.5+r()*4);
+c.setAttribute('fill','#fff');c.setAttribute('opacity',(0.08+r()*0.25).toFixed(2));s.appendChild(c);}
+</script>
+</body></html>
